@@ -1,0 +1,23 @@
+*{
+    background-color: antiquewhite;
+}
+a{
+    background-color: beige;
+    color: black;
+}
+p,h2{
+    background-color: bisque;
+    color: brown;
+}
+p,h4{
+    background-color: aliceblue;
+    color: black;
+}
+ul,li{
+    background-color: aqua;
+    color: blueviolet;
+}
+ol,li{
+    background-color: whitesmoke;
+    color: blue;
+}
